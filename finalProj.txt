@@ -1,0 +1,7 @@
+Is it a mammal?:Dog:Does it have wings?
+Dog:null:Is a bird, Cannot fly
+Is a bird, Cannot fly:Peacock:null
+Peacock:null:null
+Does it have wings?:Bird:Fish
+Bird:null:null
+Fish:null:null
